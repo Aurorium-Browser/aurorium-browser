@@ -7,9 +7,9 @@
 [Website](https://auroriumbrowser.com/?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub) · [Download](https://auroriumbrowser.com/downloads?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub) · [Pricing](https://auroriumbrowser.com/pricing?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub) · [Docs](https://auroriumbrowser.com/docs?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub) · [Blog](https://auroriumbrowser.com/blog?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub) · [Changelog](https://auroriumbrowser.com/release?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub)
 
 <p align="center">
-  <a href="https://auroriumbrowser.com/?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub"><img src="btn-website.png" alt="Visit our website" width="32%"></a>
-  <a href="https://t.me/AuroriumBrowser"><img src="btn-telegram-channel.png" alt="Join our Telegram channel" width="32%"></a>
-  <a href="https://t.me/Auroriumbrowser_chat_en"><img src="btn-telegram-chat.png" alt="Join our Telegram chat" width="32%"></a>
+  <a href="https://auroriumbrowser.com/?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub"><img src="btn-website.png" alt="Visit our website" width="460"></a><br>
+  <a href="https://t.me/AuroriumBrowser"><img src="btn-telegram-channel.png" alt="Join our Telegram channel" width="460"></a><br>
+  <a href="https://t.me/Auroriumbrowser_chat_en"><img src="btn-telegram-chat.png" alt="Join our Telegram chat" width="460"></a><br>
 </p>
 
 ---
