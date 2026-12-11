@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/aurorium-2-0-banner.jpg" alt="Aurorium 2.0 – new interface, Safari and Firefox profiles on native engines, and cloud phones" width="100%"></p>
+<p align="center"><img src="aurorium-2-0-banner.jpg" alt="Aurorium 2.0 – new interface, Safari and Firefox profiles on native engines, and cloud phones" width="100%"></p>
 
 # Aurorium Browser
 
@@ -7,9 +7,9 @@
 [Website](https://auroriumbrowser.com/?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub) · [Download](https://auroriumbrowser.com/downloads?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub) · [Pricing](https://auroriumbrowser.com/pricing?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub) · [Docs](https://auroriumbrowser.com/docs?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub) · [Blog](https://auroriumbrowser.com/blog?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub) · [Changelog](https://auroriumbrowser.com/release?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub)
 
 <p align="center">
-  <a href="https://auroriumbrowser.com/?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub"><img src="assets/btn-website.png" alt="Visit our website" width="32%"></a>
-  <a href="https://t.me/AuroriumBrowser"><img src="assets/btn-telegram-channel.png" alt="Join our Telegram channel" width="32%"></a>
-  <a href="https://t.me/Auroriumbrowser_chat_en"><img src="assets/btn-telegram-chat.png" alt="Join our Telegram chat" width="32%"></a>
+  <a href="https://auroriumbrowser.com/?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub"><img src="btn-website.png" alt="Visit our website" width="32%"></a>
+  <a href="https://t.me/AuroriumBrowser"><img src="btn-telegram-channel.png" alt="Join our Telegram channel" width="32%"></a>
+  <a href="https://t.me/Auroriumbrowser_chat_en"><img src="btn-telegram-chat.png" alt="Join our Telegram chat" width="32%"></a>
 </p>
 
 ---
@@ -31,7 +31,7 @@ Instead of picking fingerprints from a fixed database, Aurorium uses its own AI 
 
 ## Key features
 
-<p align="center"><img src="assets/aurorium-overview.gif" alt="Aurorium overview: AI fingerprints, messenger, team work, mobile app, Cure53 audit" width="600"></p>
+<p align="center"><img src="aurorium-overview.gif" alt="Aurorium overview: AI fingerprints, messenger, team work, mobile app, Cure53 audit" width="600"></p>
 
 - **[AI fingerprint](https://auroriumbrowser.com/features/ai-fingerprint?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub)** – one click generates a realistic, consistent fingerprint.
 - **Three browser engines** – Chromium, Firefox (Gecko) and Safari (WebKit) profiles.
